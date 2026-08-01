@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Girlfriend's Day ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ff758c,#ff7eb3);
+    color:white;
+    overflow-x:hidden;
+    text-align:center;
+}
+
+.container{
+    padding:40px 20px;
+}
+
+h1{
+    font-size:3rem;
+    margin-top:30px;
+}
+
+h2{
+    margin:20px 0;
+}
+
+.message{
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+    font-size:1.2rem;
+    background:rgba(255,255,255,0.15);
+    padding:25px;
+    border-radius:20px;
+    backdrop-filter:blur(10px);
+}
+
+.gallery{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    margin-top:40px;
+}
+
+.gallery img{
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border-radius:20px;
+    border:4px solid white;
+}
+
+button{
+    margin-top:35px;
+    padding:15px 35px;
+    border:none;
+    border-radius:40px;
+    font-size:18px;
+    cursor:pointer;
+    background:white;
+    color:#ff4d88;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+#hidden{
+    display:none;
+    margin-top:30px;
+    font-size:1.3rem;
+}
+
+.heart{
+    position:fixed;
+    top:-10px;
+    color:red;
+    animation:fall linear forwards;
+}
+
+@keyframes fall{
+    to{
+        transform:translateY(110vh);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>❤️ Happy Girlfriend's Day ❤️</h1>
+
+<h2>To the Most Special Person in My Life</h2>
+
+<div class="message">
+
+<p>
+Happy Girlfriend's Day! 🌹
+</p>
+
+<br>
+
+<p>
+I don't know if words can fully express how much you mean to me,
+but today I just want you to know that meeting you has made my life
+brighter. Your smile brings me peace, your kindness inspires me,
+and every moment with you becomes a memory I treasure.
+</p>
+
+<br>
+
+<p>
+Thank you for being yourself.
+No matter what happens, I hope we continue to grow, laugh,
+and create beautiful memories together.
+</p>
+
+<br>
+
+<p>
+You are truly special to me. ❤️
+</p>
+
+</div>
+
+<div class="gallery">
+<img src="photo1.jpg" alt="">
+<img src="photo2.jpg" alt="">
+<img src="photo3.jpg" alt="">
+</div>
+
+<button onclick="showMessage()">
+Click Here ❤️
+</button>
+
+<div id="hidden">
+<h2>🌹 I Really Like You 🌹</h2>
+<p>
+Thank you for being part of my life.
+Happy Girlfriend's Day ❤️
+</p>
+</div>
+
+<audio autoplay loop controls style="margin-top:40px;">
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+</div>
+
+<script>
+
+function showMessage(){
+document.getElementById("hidden").style.display="block";
+}
+
+setInterval(()=>{
+let heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="❤️";
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(20+Math.random()*30)+"px";
+heart.style.animationDuration=(3+Math.random()*3)+"s";
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},6000);
+
+},300);
+
+</script>
+
+</body>
+</html>
